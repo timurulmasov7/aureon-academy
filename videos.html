@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tutor Videos | Aureon Academy</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <header class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                <span>Aureon<span class="highlight">.</span></span>
+            </a>
+            <nav class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="tutors.html">Our Tutors</a>
+                <a href="videos.html" class="active">Tutor Videos</a>
+                <a href="contact.html">Contact</a>
+            </nav>
+            <div class="nav-cta">
+                <a href="contact.html" class="btn btn-primary">Book Free Trial</a>
+            </div>
+            <button class="mobile-menu-btn" aria-label="Toggle menu">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container text-center">
+            <span class="subtitle">Masterclass Library</span>
+            <h1>Topic Breakdowns by <span class="gradient-text">Our Expert Tutors</span></h1>
+            <p>Watch short, high-yield concept breakdowns designed to give you instant clarity on tricky SAT and IELTS topics.</p>
+        </div>
+    </section>
+
+    <!-- Video Library Section -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="video-filter-bar">
+                <button class="filter-btn active" data-filter="all">All Videos</button>
+                <button class="filter-btn" data-filter="sat-math">SAT Math</button>
+                <button class="filter-btn" data-filter="sat-verbal">SAT Verbal</button>
+                <button class="filter-btn" data-filter="ielts">IELTS Speaking</button>
+            </div>
+
+            <div class="videos-grid">
+                <!-- Video Card 1 -->
+                <div class="video-card" data-category="sat-math">
+                    <div class="video-thumb-container" data-video-id="dQw4w9WgXcQ" data-video-title="SAT Math: Quadratic Shortcuts in Under 5 Minutes">
+                        <div class="thumb-overlay">
+                            <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <div class="thumb-badge sat">SAT Math</div>
+                        <div class="thumb-duration">4:45</div>
+                        <div class="thumb-visual bg-v1"><i class="fa-solid fa-square-root-variable"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Quadratic Shortcuts in Under 5 Minutes</h3>
+                        <p>Dr. Alexander Vance breaks down polynomial manipulation tricks to solve complex algebra questions instantly.</p>
+                        <div class="video-meta">
+                            <span><i class="fa-regular fa-clock"></i> 4 mins</span>
+                            <span class="watch-now-trigger"><i class="fa-solid fa-play"></i> Watch Video</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 2 -->
+                <div class="video-card" data-category="ielts">
+                    <div class="video-thumb-container" data-video-id="L_LUpnjgPso" data-video-title="IELTS Speaking Part 2: How to Speak for 2 Minutes Without Stopping">
+                        <div class="thumb-overlay">
+                            <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <div class="thumb-badge ielts">IELTS</div>
+                        <div class="thumb-duration">7:12</div>
+                        <div class="thumb-visual bg-v2"><i class="fa-solid fa-microphone-lines"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>IELTS Speaking Part 2: The 4-Step Story Framework</h3>
+                        <p>Elena Rostova shares her foolproof structural template to ensure you never run out of ideas during cue card tasks.</p>
+                        <div class="video-meta">
+                            <span><i class="fa-regular fa-clock"></i> 7 mins</span>
+                            <span class="watch-now-trigger"><i class="fa-solid fa-play"></i> Watch Video</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Video Card 3 -->
+                <div class="video-card" data-category="sat-verbal">
+                    <div class="video-thumb-container" data-video-id="kJQP7kiw5Fk" data-video-title="SAT Reading: Conquering Hard Command of Evidence Questions">
+                        <div class="thumb-overlay">
+                            <div class="play-circle"><i class="fa-solid fa-play"></i></div>
+                        </div>
+                        <div class="thumb-badge sat">SAT Verbal</div>
+                        <div class="thumb-duration">6:30</div>
+                        <div class="thumb-visual bg-v3"><i class="fa-solid fa-book-open-reader"></i></div>
+                    </div>
+                    <div class="video-info">
+                        <h3>Conquering Hard Command of Evidence</h3>
+                        <p>Marcus Chen reveals how to pair line citations with paragraph claims without falling for misleading distractor choices.</p>
+                        <div class="video-meta">
+                            <span><i class="fa-regular fa-clock"></i> 6 mins</span>
+                            <span class="watch-now-trigger"><i class="fa-solid fa-play"></i> Watch Video</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Video Modal -->
+    <div class="video-modal" id="videoModal">
+        <div class="modal-content">
+            <button class="close-modal" id="closeModal"><i class="fa-solid fa-xmark"></i></button>
+            <h3 id="modalVideoTitle">Video Title</h3>
+            <div class="video-player-frame" id="videoPlayerContainer">
+                <!-- Embedded iframe will load here -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-col">
+                <a href="index.html" class="logo">
+                    <div class="logo-icon"><i class="fa-solid fa-graduation-cap"></i></div>
+                    <span>Aureon<span class="highlight">.</span></span>
+                </a>
+                <p>Modern, playful, and high-performance tutoring for SAT & IELTS students.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>Navigation</h4>
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="tutors.html">Our Tutors</a>
+                <a href="videos.html">Tutor Videos</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+            <div class="footer-col">
+                <h4>Programs</h4>
+                <a href="index.html">SAT Mastery</a>
+                <a href="index.html">IELTS Accelerator</a>
+                <a href="videos.html">Topic Breakdown Videos</a>
+                <a href="contact.html">Mock Exams</a>
+            </div>
+            <div class="footer-col">
+                <h4>Contact Info</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 42 Scholar Way, Suite 300</p>
+                <p><i class="fa-solid fa-envelope"></i> hello@aureonacademy.com</p>
+                <p><i class="fa-solid fa-phone"></i> +1 (555) 388-7366</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Aureon Academy. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
