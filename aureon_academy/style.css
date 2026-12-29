@@ -147,6 +147,12 @@ h3 { font-size: 1.5rem; }
     gap: 8px;
 }
 
+.nav-logo-img {
+    height: 32px;
+    width: auto;
+    object-fit: contain;
+}
+
 .logo-icon {
     font-size: 1.8rem;
 }
@@ -226,9 +232,11 @@ h3 { font-size: 1.5rem; }
     background: var(--white);
     padding: 30px;
     border-radius: 30px;
-    box-shadow: var(--box-shadow);
+    box-shadow: 0 15px 40px rgba(108, 92, 231, 0.12);
+    border: 2px solid rgba(108, 92, 231, 0.08);
     position: relative;
     z-index: 2;
+    margin-right: 15px;
 }
 
 .tutor-preview-grid {
@@ -239,14 +247,17 @@ h3 { font-size: 1.5rem; }
 
 .preview-card {
     background: var(--light);
-    padding: 20px;
+    padding: 24px 20px;
     border-radius: 20px;
     text-align: center;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
 }
 
 .avatar-ph {
-    width: 60px;
-    height: 60px;
+    width: 64px;
+    height: 64px;
     border-radius: 50%;
     background: var(--primary);
     color: var(--white);
@@ -254,12 +265,13 @@ h3 { font-size: 1.5rem; }
     align-items: center;
     justify-content: center;
     font-weight: 800;
-    font-size: 1.2rem;
-    margin: 0 auto 15px;
+    font-size: 1.25rem;
+    margin: 0 auto 12px;
+    box-shadow: 0 4px 12px rgba(108, 92, 231, 0.25);
 }
 
 .preview-card h4 { font-size: 1rem; margin-bottom: 5px; }
-.preview-card p { font-size: 0.8rem; color: var(--gray); margin: 0; }
+.preview-card p { font-size: 0.75rem; color: var(--gray); margin: 0; white-space: nowrap; }
 
 .floating-card {
     position: absolute;
