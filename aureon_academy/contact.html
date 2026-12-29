@@ -7,6 +7,15 @@
     <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- EmailJS SDK -->
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            emailjs.init({
+                publicKey: "8fpwY3GsElvwaeK7M"
+            });
+        })();
+    </script>
 </head>
 <body>
     <header class="navbar">
@@ -101,9 +110,12 @@
                         <label for="message">Your Message or Goal</label>
                         <textarea id="message" rows="4" placeholder="Tell us your target score or university goal..."></textarea>
                     </div>
-                    <button type="submit" class="btn btn-primary w-full btn-lg">Send Message <i class="fas fa-paper-plane"></i></button>
-                    <div id="formSuccess" class="form-success hidden">
-                        <i class="fas fa-check-circle text-yellow"></i> Thank you! Your message has been sent. We will contact you soon at St. Idrok 93 or via phone!
+                    <button type="submit" id="submitBtn" class="btn btn-primary w-full btn-lg">Send Message <i class="fas fa-paper-plane"></i></button>
+                    <div id="formSuccess" class="form-success hidden mt-3" style="display: none; padding: 12px; background: #e6f4ea; color: #137333; border-radius: 8px; margin-top: 15px; font-weight: 500;">
+                        <i class="fas fa-check-circle"></i> Thank you! Your consultation request has been sent to Temur & Asadullo. We will contact you soon!
+                    </div>
+                    <div id="formError" class="form-error hidden mt-3" style="display: none; padding: 12px; background: #fce8e6; color: #c5221f; border-radius: 8px; margin-top: 15px; font-weight: 500;">
+                        <i class="fas fa-exclamation-circle"></i> Oops! Something went wrong. Please call us directly at +998 95 240 38 08.
                     </div>
                 </form>
             </div>

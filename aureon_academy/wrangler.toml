@@ -1,0 +1,8 @@
+name = "aureon-academy"
+main = "worker.js"
+compatibility_date = "2026-12-29"
+
+[assets]
+directory = "."
+binding = "ASSETS"
+run_worker_first = true

@@ -1,0 +1,5 @@
+.wrangler/
+*.map
+worker.js
+wrangler.toml
+.assetsignore
