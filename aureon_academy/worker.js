@@ -16,11 +16,15 @@ export default {
             body: JSON.stringify({ chat_id: env.TELEGRAM_CHAT_ID, text }),
           }
         );
-  
-        return new Response(JSON.stringify({ ok: tgRes.ok }), {
-          status: tgRes.ok ? 200 : 502,
-          headers: { 'Content-Type': 'application/json' },
-        });
+        
+        const tgData = await tgRes.json().catch(() => ({}));
+        return new Response(
+          JSON.stringify({ ok: tgRes.ok, tgStatus: tgRes.status, tgError: tgRes.ok ? undefined : tgData }),
+          {
+            status: tgRes.ok ? 200 : 502,
+            headers: { 'Content-Type': 'application/json' },
+          }
+        );
       }
   
       return env.ASSETS.fetch(request);
